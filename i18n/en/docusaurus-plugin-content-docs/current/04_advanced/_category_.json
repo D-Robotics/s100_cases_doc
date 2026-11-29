@@ -1,0 +1,9 @@
+{
+  "label": "4. Advanced Cases",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "slug": "/04_advanced",
+    "description": "The advanced stage combines validated models and peripherals into interactive applications, with a focus on module orchestration, audio-visual synchronization, on-device resources, and the interaction experience."
+  }
+}

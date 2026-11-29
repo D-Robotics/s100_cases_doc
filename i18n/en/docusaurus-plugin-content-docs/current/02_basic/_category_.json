@@ -1,0 +1,9 @@
+{
+  "label": "2. Basic Cases",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "slug": "/02_basic",
+    "description": "This stage is intended for developers who have mastered basic Linux operations, and lets you experience board deployment of vision and speech models on the RDK S100P."
+  }
+}

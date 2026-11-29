@@ -1,0 +1,34 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.docsSidebar.category.1. 入门案例": {
+    "message": "1. Getting Started",
+    "description": "The label for category 1. 入门案例 in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.2. 初阶案例": {
+    "message": "2. Basic Cases",
+    "description": "The label for category 2. 初阶案例 in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.2. 初阶案例.link.generated-index.description": {
+    "message": "This stage is intended for developers who have mastered basic Linux operations, and lets you experience board deployment of vision and speech models on the RDK S100P.",
+    "description": "The generated-index page description for category 2. 初阶案例 in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.3. 进阶案例": {
+    "message": "3. Intermediate Cases",
+    "description": "The label for category 3. 进阶案例 in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.3. 进阶案例.link.generated-index.description": {
+    "message": "On the RDK S100P, try image-text Q&A, text chat, and audio-driven digital humans respectively, and understand the complete pipeline from input to board-side inference to browser display.",
+    "description": "The generated-index page description for category 3. 进阶案例 in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.4. 高阶案例": {
+    "message": "4. Advanced Cases",
+    "description": "The label for category 4. 高阶案例 in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.4. 高阶案例.link.generated-index.description": {
+    "message": "The advanced stage combines validated models and peripherals into interactive applications, with a focus on module orchestration, audio-visual synchronization, on-device resources, and the interaction experience.",
+    "description": "The generated-index page description for category 4. 高阶案例 in sidebar docsSidebar"
+  }
+}
