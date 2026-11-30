@@ -26,7 +26,7 @@ This case targets developers with a background in Linux, Python, and deep learni
 
 **Training and deployment workflow**:
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/act-train-deploy-flow.png" alt="The image shows the ACT workflow from demonstration data to running on the board. The training machine first performs training, export, and compilation; the demonstration data is trained with LeRobot ACT to generate a checkpoint, and the two types of HBM, together with the accompanying statistics and ONNX export, then undergo calibration and OE compilation. In the deployment stage, offline verification is first performed on the RDK S100P, then real-time read-only verification, and finally towel folding on the real machine. This figure corresponds to the Training and Deployment Workflow section in the document and visually presents the workflow steps." style={{ width: '100%' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/en/act-train-deploy-flow-en.png" alt="The image shows the ACT workflow from demonstration data to running on the board. The training machine first performs training, export, and compilation; the demonstration data is trained with LeRobot ACT to generate a checkpoint, and the two types of HBM, together with the accompanying statistics and ONNX export, then undergo calibration and OE compilation. In the deployment stage, offline verification is first performed on the RDK S100P, then real-time read-only verification, and finally towel folding on the real machine. This figure corresponds to the Training and Deployment Workflow section in the document and visually presents the workflow steps." style={{ width: '100%' }} />
 
 ## Hardware and Source Code Preparation
 
@@ -230,7 +230,7 @@ When locating accuracy loss, use the same set of observations to compare the flo
 
 **On-board runtime architecture**:
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/act-board-architecture.png" alt="The image shows the ACT on-board runtime architecture. The RDK S100P is responsible for the inference service and the control service; it receives three camera images (head/left wrist/right wrist) and dual-arm state feedback (joints and gripper), and after preprocessing generates action chunks through ACT, which the control service then consumes at 30 Hz. Finally, USB-CAN transmits the data to the dual arms and grippers, forming a closed loop. This figure is closely related to the context and visually presents the flow and functions of each part of the on-board runtime architecture." style={{ width: '100%' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/en/act-board-architecture-en.png" alt="The image shows the ACT on-board runtime architecture. The RDK S100P is responsible for the inference service and the control service; it receives three camera images (head/left wrist/right wrist) and dual-arm state feedback (joints and gripper), and after preprocessing generates action chunks through ACT, which the control service then consumes at 30 Hz. Finally, USB-CAN transmits the data to the dual arms and grippers, forming a closed loop. This figure is closely related to the context and visually presents the flow and functions of each part of the on-board runtime architecture." style={{ width: '100%' }} />
 
 Download and extract the ACT source package on the board, and extract the trained model files at the same time.
 
@@ -272,7 +272,7 @@ The startup script automatically configures both CAN interfaces at 1 Mbps and ma
 
 Fill the actual serial numbers into `runtime/hardware-bindings.json`; the figure below shows an example hardware configuration for this case.
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/act-hardware-bindings-example.png" alt="Example hardware-bindings.json configuration showing the left and right CAN serials, 1 Mbps bitrate, and three camera serials" style={{ width: '100%' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/en/act-hardware-bindings-example-en.png" alt="Example hardware-bindings.json configuration showing the left and right CAN serials, 1 Mbps bitrate, and three camera serials" style={{ width: '100%' }} />
 
 ### Read-Only Verification
 
