@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # ACT 双臂叠毛巾
 
-在 RDK S100P 上运行 ACT 动作模型，利用三路相机图像和双臂状态生成动作目标，演示折叠毛巾。训练使用 LeRobot 框架，模型通过地瓜 OE 工具链部署到 BPU。
+在 RDK S100P 上运行 ACT 动作模型，利用三路相机图像和双臂状态生成动作目标，演示折叠毛巾。训练使用 LeRobot 框架，模型通过 D-Robotics OE 工具链部署到 BPU。
 
 ## 效果展示
 
