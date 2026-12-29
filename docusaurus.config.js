@@ -88,6 +88,11 @@ const config = {
     {
       src: `${resolvedBaseUrl}js/dify-config.js`,
     },
+    // 站内自定义事件埋点（search / search-miss / nav-click / cross-product / outbound）
+    {
+      src: `${resolvedBaseUrl}js/umami-events.js`,
+      defer: true,
+    },
   ],
   headTags: [
     {
