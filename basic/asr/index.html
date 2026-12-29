@@ -14,7 +14,7 @@
 <script src="https://hm.baidu.com/hm.js?24dd63cad43b63889ea6bede5fd1ab9e" async></script>
 <script src="/s100_cases_doc/js/dify-config.js"></script>
 <script src="/s100_cases_doc/js/umami-events.js" defer="defer"></script><link rel="stylesheet" href="/s100_cases_doc/assets/css/styles.5f69e595.css">
-<script src="/s100_cases_doc/assets/js/runtime~main.5b8adbbc.js" defer="defer"></script>
+<script src="/s100_cases_doc/assets/js/runtime~main.28c5148c.js" defer="defer"></script>
 <script src="/s100_cases_doc/assets/js/main.976340da.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -37,9 +37,9 @@
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="效果展示">效果展示<a href="#效果展示" class="hash-link" aria-label="效果展示的直接链接" title="效果展示的直接链接">​</a></h2>
 <p>录音结束后，终端显示识别文字及本轮录音路径，程序自动退出。</p>
 <p><strong>ASR 中文语音识别结果</strong>：</p>
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/wav2vec2-asr-result.jpg" alt="图片展示的是 Wav2Vec2 ASR 中文语音识别效果展示。在终端执行`bash run_asr.sh`命令后，显示了录音路径、录音采样率等信息，接着识别出“你好，我来自广东省”，并以红色框突出显示。该图片与文档中“效果展示”部分对应，直观呈现了没有麦克风时执行`bash run_asr.sh--sample`体验示例音频后的识别结果，验证了 ASR 中文语音识别功能。" style="width:100%">
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/wav2vec2-asr-result.jpg" alt="图片展示的是 Wav2Vec2 ASR 中文语音识别效果展示。在终端执行 `bash run_asr.sh` 命令后，显示了录音路径、录音采样率等信息，接着识别出“你好，我来自广东省”，并以红色框突出显示。该图片与文档中“效果展示”部分对应，直观呈现了没有麦克风时执行 `bash run_asr.sh--sample` 体验示例音频后的识别结果，验证了 ASR 中文语音识别功能。" style="width:100%">
 <h3 class="anchor anchorWithStickyNavbar_LWe7" id="性能参考">性能参考<a href="#性能参考" class="hash-link" aria-label="性能参考的直接链接" title="性能参考的直接链接">​</a></h3>
-<p>案例音频时长 4.59 秒，性能统计如下：</p>
+<p>案例音频时 长 4.59 秒，性能统计如下：</p>
 <div class="markdown-table-scroll"><table><thead><tr><th>指标</th><th>均值</th></tr></thead><tbody><tr><td>文件输入到完整转写</td><td>74.26 ms</td></tr><tr><td>处理耗时</td><td>0.016 RTF</td></tr></tbody></table></div>
 <p><strong>BPU 资源占用</strong>：</p>
 <img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/wav2vec2-asr-bpu-usage.png" alt="图片为运行案例音频4.59秒的性能统计中BPU资源占用的折线图。横轴为采集时间（秒），从0到8秒；纵轴为BPU资源占用（%），从0到100%。图中蓝色折线从0开始，随时间增长逐渐上升，峰值接近100%，后快速下降至0，表明在录音过程中BPU资源占用情况。该图与上下文紧密相关，直观呈现了BPU资源占用随时间变化的动态情况。" style="width:100%">
