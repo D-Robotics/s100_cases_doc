@@ -54,7 +54,7 @@ bash run_asr.sh
 
 **ASR 中文语音识别结果**：
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/wav2vec2-asr-result.jpg" alt="图片展示的是 Wav2Vec2 ASR 中文语音识别效果展示。在终端执行`bash run_asr.sh`命令后，显示了录音路径、录音采样率等信息，接着识别出“你好，我来自广东省”，并以红色框突出显示。该图片与文档中“效果展示”部分对应，直观呈现了没有麦克风时执行`bash run_asr.sh--sample`体验示例音频后的识别结果，验证了 ASR 中文语音识别功能。" style={{ width: '100%' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/wav2vec2-asr-result.jpg" alt="图片展示的是 Wav2Vec2 ASR 中文语音识别效果展示。在终端执行 `bash run_asr.sh` 命令后，显示了录音路径、录音采样率等信息，接着识别出“你好，我来自广东省”，并以红色框突出显示。该图片与文档中“效果展示”部分对应，直观呈现了没有麦克风时执行 `bash run_asr.sh--sample` 体验示例音频后的识别结果，验证了 ASR 中文语音识别功能。" style={{ width: '100%' }} />
 
 ### 性能参考
 

@@ -70,4 +70,4 @@ python3 gpio_button.py
 
 按下按钮后，终端打印 “Starting demo now! Press CTRL+C to exit”；按 Ctrl+C 退出。
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/gpio-terminal-output.jpg" alt="图片展示了在 Ubuntu 系统下运行`gpio_button.py`程序的终端界面。界面中显示了程序运行信息，包括等待按钮按下、按 Ctrl+C 退出等提示，以及“root@ubuntu:" style={{ width: '60%' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/gpio-terminal-output.jpg" alt="图片展示了在 Ubuntu 系统下运行 `gpio_button.py` 程序的终端界面。界面中显示了程序运行信息，包括等待按钮按下、按 Ctrl+C 退出等提示，以及“root@ubuntu:" style={{ width: '60%' }} />

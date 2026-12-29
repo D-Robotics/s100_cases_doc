@@ -65,8 +65,8 @@ bash scripts/setup_env.sh
 
 | 资源 | 获取方式与版本要求 |
 |-|-|
-| Qwen2.5-1.5B（可选） | [地瓜官方部署说明](https://developer.d-robotics.cc/oe_llm_s100p_doc/guide/quickstart/S100P/qwen2_5/simple_development_qwen)。使用 `Qwen2.5_1.5B_Instruct_1024.hbm` 及配套 SDK 分词器、模板。 |
-| Gemma4-E2B（可选） | [地瓜官方 S100P 模型说明](https://github.com/D-Robotics/rdk_model_zoo/tree/main/samples/llm/gemma4-e2b/model)。下方准备命令从官方归档获取视觉模型、语言模型、词嵌入和分词器，共约 6.75 GB。 |
+| Qwen2.5-1.5B（可选） | [D-Robotics 官方部署说明](https://developer.d-robotics.cc/oe_llm_s100p_doc/guide/quickstart/S100P/qwen2_5/simple_development_qwen)。使用 `Qwen2.5_1.5B_Instruct_1024.hbm` 及配套 SDK 分词器、模板。 |
+| Gemma4-E2B（可选） | [D-Robotics 官方 S100P 模型说明](https://github.com/D-Robotics/rdk_model_zoo/tree/main/samples/llm/gemma4-e2b/model)。下方准备命令从官方归档获取视觉模型、语言模型、词嵌入和分词器，共约 6.75 GB。 |
 | 中文 ASR | [sherpa-onnx 官方包](https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23.tar.bz2)。使用 14M 中文流式 Zipformer 的 int8 模型。 |
 | 小雅 TTS | [sherpa-onnx 官方完整包](https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-zh_CN-xiao_ya-medium.tar.bz2)。需保留词典、词表和三个 FST。 |
 | 关键词模型 | [sherpa-onnx 官方包](https://github.com/k2-fsa/sherpa-onnx/releases/download/kws-models/sherpa-onnx-kws-zipformer-zh-en-3M-2025-12-20.tar.bz2)。本例使用 `chunk-8`、int8 encoder/joiner 和 FP32 decoder。 |
@@ -125,7 +125,7 @@ printf '地瓜地瓜 @地瓜地瓜\n' > keywords_raw.txt
 
 拾音服务的 `wake.json` 配置如下：
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/digital-human-wake-config.png" alt="这张图片展示了拾音服务中`wake.json`的配置内容，该配置与准备关键词模型的步骤相关。配置文件中明确设置了`keyword`为“地瓜地瓜”，对应需要在`keywords_raw.txt`中写入的词表内容；同时包含`num_threads`、`preroll_s`、`utterance_limit_s`等多项配置参数，还指定了关键词模型的存储路径，且`barge_in_verified`参数设置为`false`，这些配置将用于基于已安装的 sherpa-onnx 环境运行词表相关功能。" style={{ width: '100%' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/digital-human-wake-config.png" alt="这张图片展示了拾音服务中 `wake.json` 的配置内容，该配置与准备关键词模型的步骤相关。配置文件中明确设置了 `keyword` 为“地瓜地瓜”，对应需要在 `keywords_raw.txt` 中写入的词表内容；同时包含 `num_threads`、`preroll_s`、`utterance_limit_s` 等多项配置参数，还指定了关键词模型的存储路径，且 `barge_in_verified` 参数设置为 `false`，这些配置将用于基于已安装的 sherpa-onnx 环境运行词表相关功能。" style={{ width: '100%' }} />
 
 #### LiteAvatar 模型与人物素材
 
@@ -144,7 +144,7 @@ python3 scripts/configure.py
 
 资源、环境与设备路径配置 `config/paths.json` 如下：
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/digital-human-paths-config.png" alt="图片展示的是一个名为`config/paths.json`的配置文件内容。文件中定义了多个路径，如`resource_root`指向`/root/rdk_demo/data`，`python`指向`/root/rdk_demo/data/envs/avatar/bin/python`等。其中，`avatar_root`路径为`/root/rdk_demo/data/runtimes/liteavatar`，`qwen_model`路径为`/root/rdk_demo/data/models/qwen2.5_1.5B/Qwen2.5_1.5B_Instruct_1024.hbm`。该配置文件与文档中 2.3 配置应用部分相关，用于配置本案例资源、环境与设备路径。" style={{ width: '100%' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/digital-human-paths-config.png" alt="图片展示的是一个名为 `config/paths.json` 的配置文件内容。文件中定义了多个路径，如 `resource_root` 指向 `/root/rdk_demo/data`，`python` 指向 `/root/rdk_demo/data/envs/avatar/bin/python` 等。其中，`avatar_root` 路径为 `/root/rdk_demo/data/runtimes/liteavatar`，`qwen_model` 路径为 `/root/rdk_demo/data/models/qwen2.5_1.5B/Qwen2.5_1.5B_Instruct_1024.hbm`。该配置文件与文档中 2.3 配置应用部分相关，用于配置本案例资源、环境与设备路径。" style={{ width: '100%' }} />
 
 各模块的启动命令和环境变量位于 `config/processes.json`。
 

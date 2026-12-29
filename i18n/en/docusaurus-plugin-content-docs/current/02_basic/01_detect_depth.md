@@ -12,7 +12,7 @@ The YOLO26l object detection and relative depth estimation models run simultaneo
 
 | Hardware | Model | Result |
 |-|-|-|
-| RDK S100P, USB camera | Detect 640 × 640 NV12; Depth Lite 768 × 768 | 30 fps measured with a 30fps camera |
+| RDK S100P, USB camera | Detect 640 × 640 NV12; Depth Lite 768 × 768 | 30 fps measured with a 30 fps camera |
 
 ## Hardware Connection
 
@@ -72,7 +72,7 @@ YOLO26 object detection and relative depth display
 | --- | --- |
 | Detect (including pre- and post-processing) | 14.0ms |
 | Depth (including pre- and post-processing) | 8.3ms |
-| Actual frame rate | 30fps |
+| Actual frame rate | 30 fps |
 
 ## FAQ
 

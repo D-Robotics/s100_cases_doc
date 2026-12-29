@@ -101,6 +101,6 @@ python3 /app/40pin_samples/test_serial.py
 
 **回环输出示例**：
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/uart-loopback-output.jpg" alt="图片展示的是在 Ubuntu 系统下运行串口回环示例的输出结果。首先列出可用的串口设备，接着提示输入需测试的串口设备名及波特率，最终选择`/dev/ttyS2`和波特率 115200。程序开始运行后，持续发送“AA55”数据，并在发送后立即接收相同数据，循环进行。该图片与文档中“验证并运行”部分对应，直观呈现了串口回环示例的运行情况。" style={{ width: '100%' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/uart-loopback-output.jpg" alt="图片展示的是在 Ubuntu 系统下运行串口回环示例的输出结果。首先列出可用的串口设备，接着提示输入需测试的串口设备名及波特率，最终选择 `/dev/ttyS2` 和波特率 115200。程序开始运行后，持续发送“AA55”数据，并在发送后立即接收相同数据，循环进行。该图片与文档中“验证并运行”部分对应，直观呈现了串口回环示例的运行情况。" style={{ width: '100%' }} />
 
 按 Ctrl+C 停止。

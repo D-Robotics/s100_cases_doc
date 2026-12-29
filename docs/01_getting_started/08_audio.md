@@ -33,7 +33,7 @@ sudo apt install -y alsa-utils
 arecord -l
 ```
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/audio-arecord-devices.png" alt="这是 Ubuntu 系统的终端命令执行结果，显示执行`arecord -l`命令后，列出了可用的音频捕获硬件设备，内容为：系统当前存在编号为 card 1、名为 MCP01 的 USB 音频设备，对应 device 0，该设备仅有 1 个可用子设备。该图片对应文档中“查询音频设备”部分的“查看录音设备”环节，用于确认录音设备是否正常连接并被系统识别。" style={{ width: '100%' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/audio-arecord-devices.png" alt="这是 Ubuntu 系统的终端命令执行结果，显示执行 `arecord -l` 命令后，列出了可用的音频捕获硬件设备，内容为：系统当前存在编号为 card 1、名为 MCP01 的 USB 音频设备，对应 device 0，该设备仅有 1 个可用子设备。该图片对应文档中“查询音频设备”部分的“查看录音设备”环节，用于确认录音设备是否正常连接并被系统识别。" style={{ width: '100%' }} />
 
 查看播放设备：
 
@@ -41,7 +41,7 @@ arecord -l
 aplay -l
 ```
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/audio-aplay-devices.png" alt="图片展示了在 Ubuntu 系统中使用`aplay -l`命令查看播放设备的输出结果。命令执行后，显示了播放硬件设备列表，其中 card 1 为 MCP01，device 0 是 USB Audio，Subdevices为1/1，Subdevice #0 为 subdevice #0。该图片与文档中“查看播放设备”部分内容对应，直观呈现了在 Linux 系统下查询播放设备的具体结果，帮助用户确认音频外设的播放设备信息。" style={{ width: '100%' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/samples/s100/audio-aplay-devices.png" alt="图片展示了在 Ubuntu 系统中使用 `aplay -l` 命令查看播放设备的输出结果。命令执行后，显示了播放硬件设备列表，其中 card 1 为 MCP01，device 0 是 USB Audio，Subdevices为1/1，Subdevice #0 为 subdevice #0。该图片与文档中“查看播放设备”部分内容对应，直观呈现了在 Linux 系统下查询播放设备的具体结果，帮助用户确认音频外设的播放设备信息。" style={{ width: '100%' }} />
 
 ## 示例应用
 
